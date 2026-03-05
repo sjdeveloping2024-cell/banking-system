@@ -1,0 +1,6 @@
+flask
+pyserial
+mysql-connector-python
+pandas
+openpyxl
+reportlab
